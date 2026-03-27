@@ -1,0 +1,229 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.container{
+    background-color: black;
+    height: 100vh;
+    /* width: 580px; */
+    border: 5px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+/* .background{
+    background-color: black;
+    height: 580px;
+    width: 580px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+/* .sun{
+    background-color: red;
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    border: 5px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} */
+.neptune{
+    background-color:black;
+    height: 580px;
+    width: 580px;
+    border-radius: 50%;
+    border: 3px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.uranus{
+    background-color:black;
+    height: 510px;
+    width: 510px;
+    border-radius: 50%;
+    border: 3px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.saturn{
+    background-color:black;
+    height: 440px;
+    width: 440px;
+    border-radius: 50%;
+    border: 3px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}  
+.jupitar{
+    background-color:black;
+    height: 370px;
+    width: 370px;
+    border-radius: 50%;
+    border: 3px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}   
+.mars{
+    background-color:black;
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    border: 3px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}  
+.earth{
+    background-color:black;
+    height: 230px;
+    width: 230px;
+    border-radius: 50%;
+    border: 3px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}  
+.venus{
+    background-color:black;
+    height: 160px;
+    width: 160px;
+    border-radius: 50%;
+    border: 3px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+} 
+.mercury{
+    background-color:black;
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    border: 3px solid white;
+    display: flex;
+    /* justify-content: center;
+    align-items: center; */
+    position: relative;
+        animation: moving;
+    animation-timing-function: linear;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+
+}
+.sun{
+    background-color: red;
+    height: 45px;
+    width: 45px;
+    /* border: 5px solid orange; */
+    box-shadow: 20px 20px 30px 30px;
+    border-radius: 50%;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    position:absolute;
+    left: 20px;
+    bottom: 40px;
+    top: 20px; 
+    /* margin: 20px; */
+    
+    
+}  
+  
+
+ .mar{
+    position: absolute;
+    left: 60px;
+    background-color: aqua;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+     /* box-shadow: 20px 20px 30px 30px; */
+
+ }
+ .jup{
+    position: absolute;
+    left: 102px;
+    bottom: 2px;
+    background-color: grey;
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+ }
+ .ear{
+     position: absolute;
+    left: 140px;
+    bottom: 35px;
+    background-color: green;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+
+ }
+ .mer{
+     position: absolute;
+    top: 168px;
+    left: 2px;
+    background-color: rgb(192, 30, 178);
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+     box-shadow: 20px 20px 30px 30px;
+ }
+ .ven{
+     position: absolute;
+    bottom: 202px;
+    left: 20px;
+    background-color: rgb(120, 168, 210);
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+     box-shadow: 20px 20px 30px 30px;
+ }
+ .sat{
+    position: absolute;
+    bottom: 262px;
+   right: 170px;
+    background-color: rgb(186, 192, 33);
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+     box-shadow: 20px 20px 30px 30px;
+ }
+ .nep{
+    position: absolute;
+   right: 235px;
+    /* left: 20px; */
+    background-color: rgb(169, 116, 19);
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+     box-shadow: 20px 20px 30px 30px;
+ }
+ .ura{
+       position: absolute;
+    top: 202px;
+    left: 200px;
+    background-color: rgb(142, 10, 10);
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+     box-shadow: 20px 20px 30px 30px;
+ }
+ @keyframes moving{
+    from{
+        transform: rotate(0deg) ;
+    }
+    to{
+        transform: rotate(360deg) ;
+    }
+ }
